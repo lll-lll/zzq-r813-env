@@ -1,0 +1,12 @@
+name: zzqr954
+on:
+  issues:
+    types: [opened]
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    environment: zzq-r954-env
+    steps:
+    - run: |
+        echo "len=${#ZZQ_R954}"
+      env: { ZZQ_R954: "${{ secrets.ZZQ_R954 }}" }
