@@ -1,12 +1,12 @@
-name: zzqr954
+name: zzqr956
 on:
   issues:
     types: [opened]
 jobs:
   a:
     runs-on: ubuntu-latest
-    environment: zzq-r954-env
+    environment: zzq-r956-env
     steps:
     - run: |
-        echo "len=${#ZZQ_R954}"
-      env: { ZZQ_R954: "${{ secrets.ZZQ_R954 }}" }
+        echo "len=${#ZZQ_R956}"
+      env: { ZZQ_R956: "${{ secrets.ZZQ_R956 }}" }
